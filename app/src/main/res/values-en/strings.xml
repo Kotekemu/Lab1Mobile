@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">FirstMobileLab</string>
+    <string name="full_name">Daniil Barmin</string>
+    <string name="role_title">ISTU student</string>
+    <string name="group_or_course">3 course, Б23-191-1</string>
+    <string name="phone_value">+7(912)123-45-67</string>
+    <string name="telegram_value">@kotekemu</string>
+    <string name="email_value">barmin.daniila@gmail.com</string>
+    <string name="avatar_content_description">Avatar</string>
+</resources>

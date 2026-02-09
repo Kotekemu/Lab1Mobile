@@ -1,0 +1,27 @@
+<resources>
+    <dimen name="screen_padding_h">24dp</dimen>
+    <dimen name="screen_padding_v">24dp</dimen>
+
+    <dimen name="avatar_size">120dp</dimen>
+    <dimen name="avatar_corner">10dp</dimen>
+    <dimen name="avatar_inner_padding">12dp</dimen>
+
+    <dimen name="gap_after_avatar">16dp</dimen>
+    <dimen name="gap_after_name">10dp</dimen>
+    <dimen name="gap_after_role">6dp</dimen>
+
+    <dimen name="contact_block_min_width">260dp</dimen>
+    <dimen name="contact_row_gap">10dp</dimen>
+    <dimen name="contact_icon_size">20dp</dimen>
+    <dimen name="contact_icon_text_gap">12dp</dimen>
+
+    <dimen name="landscape_gap">24dp</dimen>
+    <dimen name="landscape_left_min_width">160dp</dimen>
+    <dimen name="landscape_text_start_pad">0dp</dimen>
+    <dimen name="landscape_contacts_top_gap">18dp</dimen>
+
+    <dimen name="text_name_size">36sp</dimen>
+    <dimen name="text_role_size">16sp</dimen>
+    <dimen name="text_group_size">14sp</dimen>
+    <dimen name="text_contact_size">14sp</dimen>
+</resources>
